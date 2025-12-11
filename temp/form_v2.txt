@@ -1,0 +1,8 @@
+ERP="2.ERP2"
+IORP="INCIDENT"
+INCIDENT_NUMBER="INC00773549"
+INCIDENT_TEXT="SM12 lock issue in O75- slowness in SAP MII"
+ACTIONS="locks are due to Z program ZLX03. Defect - DFCT0014870 has been created for concern functional team to address the issue with Z program"
+ASSIGNEE="Mani /Hari"
+DEADLINE="2025-12-10"
+STATUS="WAITING_CUSTOMER"

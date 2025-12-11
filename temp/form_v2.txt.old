@@ -1,0 +1,8 @@
+ERP="2.ERP2"
+IORP="INCIDENT"
+INCIDENT_NUMBER="INC00765928"
+INCIDENT_TEXT="T1B RSA1 source system issue with DEN "
+ASSIGNEE="Mani"
+DEADLINE="2025-11-27"
+STATUS="IN-PROGRESS"
+ACTIONS="We have restored the source system connection."
