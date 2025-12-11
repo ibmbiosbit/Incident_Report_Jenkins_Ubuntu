@@ -1,0 +1,2 @@
+erp_group,incident_change,incident_change_number,incident_text,assignee,dead_line,status,actions_taken
+1.RICHEMONT,"INCIDENT","INC0975342","PROBLEM WITH VR1","Bala Sankar",2025-12-19,"IN-PROGRESS","Uncar of the kernel is done"

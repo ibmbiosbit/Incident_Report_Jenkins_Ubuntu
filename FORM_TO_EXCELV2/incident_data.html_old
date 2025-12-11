@@ -1,0 +1,152 @@
+<html><head><title>TWIN BC TEAM Report</title></head><body><h2>TWIN UNIFIED ICE Report</h2><table border='1'>
+<tr>
+<th>ERP_GROUP</th>
+<th>CATEGORY</th>
+<th>REFERENCE_NUMBER</th>
+<th>TEXT</th>
+<th>ASSIGNEE</th>
+<th>DEADLINE</th>
+<th>STATUS</th>
+<th>ACTION_TAKEN</th>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"REPORTS"</td>
+<td>"S4PRJ"</td>
+<td>"TEST To check DATE format"</td>
+<td>"NATESAN"</td>
+<td>2025-12-05</td>
+<td>"RESOLVED"</td>
+<td>"CR/AC is awaiting approvals"</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"INCIDENT"</td>
+<td>"TEST"</td>
+<td>"TEST - Implementation"</td>
+<td>"Vishnu"</td>
+<td>2025-12-03</td>
+<td>"RESOLVED"</td>
+<td>"SNOTE Implementation"</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"REPORTS"</td>
+<td>"Test"</td>
+<td>"Airbus - Weekly Report"</td>
+<td>"Deiva"</td>
+<td>2025-12-02</td>
+<td>"RESOLVED"</td>
+<td>"Weekly Report generated and Shared with Client"</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"CHANGE"</td>
+<td>"TKT12345"</td>
+<td>"Breitling - Kernel Patching - Non Prod System"</td>
+<td>"Vishnu & Deiva"</td>
+<td>2025-12-02</td>
+<td>"IN-PROGRESS"</td>
+<td>"S4D - Kernel Patched "</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"INCIDENT"</td>
+<td>"TR1300"</td>
+<td>"UNI-FR - Java Patching - Prod"</td>
+<td>"Deiva"</td>
+<td>2025-12-16</td>
+<td>"SCHEDULED"</td>
+<td>"Java Patching in ADP completed"</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"CHANGE"</td>
+<td>"TKT1234"</td>
+<td>"HYDRO - HANA DB Parameter Change"</td>
+<td>"Deiva"</td>
+<td>2025-12-09</td>
+<td>"IN-PROGRESS"</td>
+<td>"HANA DB Parameter updated in Dev System"</td>
+</tr>
+<tr>
+<td>5.ERP6</td>
+<td>"CHANGE"</td>
+<td>"CHANGE"</td>
+<td>"A10/A11 upgrade"</td>
+<td>"Dinesh"</td>
+<td>2025-12-12</td>
+<td>"IN-PROGRESS"</td>
+<td>"BASIS support"</td>
+</tr>
+<tr>
+<td>5.ERP6</td>
+<td>"EOD"</td>
+<td>"CHANGE"</td>
+<td>"AIX migration"</td>
+<td>"Dinesh"</td>
+<td>2025-12-12</td>
+<td>"IN-PROGRESS"</td>
+<td>"BASIS support"</td>
+</tr>
+<tr>
+<td>5.ERP6</td>
+<td>"INCIDENT"</td>
+<td>"139383"</td>
+<td>"HANA DB growth - BALDAT"</td>
+<td>"Dinesh"</td>
+<td>2025-12-03</td>
+<td>"RESOLVED"</td>
+<td>"Analysed and solved "</td>
+</tr>
+<tr>
+<td>5.ERP6</td>
+<td>"INCIDENT"</td>
+<td>"139582"</td>
+<td>"P80 dumps and performance"</td>
+<td>"Dinesh"</td>
+<td>2025-12-12</td>
+<td>"IN-PROGRESS"</td>
+<td>"Analysis"</td>
+</tr>
+<tr>
+<td>5.ERP6</td>
+<td>"INCIDENT"</td>
+<td>"INCIDENT"</td>
+<td>"CDN backup sync"</td>
+<td>"Dinesh"</td>
+<td>2025-12-03</td>
+<td>"RESOLVED"</td>
+<td>"Analysis and solved"</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"REPORTS"</td>
+<td>"Weekly Report"</td>
+<td>"Airbus - Weekly FUP Report"</td>
+<td>"Deiva"</td>
+<td>2025-12-02</td>
+<td>"RESOLVED"</td>
+<td>"Weekly FUP Report Generated & Analyzed and Sent to Customer "</td>
+</tr>
+<tr>
+<td></td>
+<td>"INCIDENT"</td>
+<td>"1000244306"</td>
+<td>"MSC  - TR Movement to Production"</td>
+<td>"Deiva/Vishnu"</td>
+<td>2025-12-09</td>
+<td>"IN-PROGRESS"</td>
+<td>"TR Movement to Production is planned for this week's weekly wave"</td>
+</tr>
+<tr>
+<td></td>
+<td>"INCIDENT"</td>
+<td>"136837"</td>
+<td>"UNI-FR: Kernel Patching"</td>
+<td>"Deiva/Vishnu"</td>
+<td>2025-11-28</td>
+<td>"RESOLVED"</td>
+<td>"Kernel Patching in Soman and ADS Production system is completed"</td>
+</tr>
+</table></body></html>

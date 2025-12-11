@@ -1,0 +1,11 @@
+incident_number,incident_text,assignee,dead_line,actions_taken
+INC3245323,"ER1","RITU",24-11-2025,"OPEN"
+INC3245323,"QD2","SAM",23-11-2025,"INPROGRESS"
+INC3245323,"QW@","SASF",23-11-2025,"CLOSED"
+INC876543,"PR1","BALA",29-12-2025,"OPEN"
+INC0975342,"PROBLEM WITH VR1","NATESAN",20-09-2025,"CLOSED"
+INC00009,"TEST for RICHEMONT","Ronnie",22-03-2026,"IN PROGRESS"
+INC00762282," ARKEMA - sapo3c_X62 - MaxDB-Datasize is in state warning","Manikandan ANBAZHAGAN",13-11-2025,"Data area extended "
+INC876543,"PROBLEM WITH VR1","BALA",29-12-2025,"OPEN"
+INC876543,"Index creation issue","Bala Sankar",,"CR/AC is awaiting approvals"
+INC000067,"TEST To check DATE format","Bala Sankar",2025-12-26,"TEST UPDATE"

@@ -1,0 +1,72 @@
+<html><head><title>TWIN BC TEAM Report</title></head><body><h2>TWIN UNIFIED ICE Report</h2><table border='1'>
+<tr>
+<th>ERP_GROUP</th>
+<th>CATEGORY</th>
+<th>REFERENCE_NUMBER</th>
+<th>TEXT</th>
+<th>ASSIGNEE</th>
+<th>DEADLINE</th>
+<th>STATUS</th>
+<th>ACTION_TAKEN</th>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"REPORTS"</td>
+<td>"S4PRJ"</td>
+<td>"TEST To check DATE format"</td>
+<td>"NATESAN"</td>
+<td>2025-12-05</td>
+<td>"RESOLVED"</td>
+<td>"CR/AC is awaiting approvals"</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"INCIDENT"</td>
+<td>"TEST"</td>
+<td>"TEST - Implementation"</td>
+<td>"Vishnu"</td>
+<td>2025-12-03</td>
+<td>"RESOLVED"</td>
+<td>"SNOTE Implementation"</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"REPORTS"</td>
+<td>"Test"</td>
+<td>"Airbus - Weekly Report"</td>
+<td>"Deiva"</td>
+<td>2025-12-02</td>
+<td>"RESOLVED"</td>
+<td>"Weekly Report generated and Shared with Client"</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"CHANGE"</td>
+<td>"TKT12345"</td>
+<td>"Breitling - Kernel Patching - Non Prod System"</td>
+<td>"Vishnu & Deiva"</td>
+<td>2025-12-02</td>
+<td>"IN-PROGRESS"</td>
+<td>"S4D - Kernel Patched "</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"INCIDENT"</td>
+<td>"TR1300"</td>
+<td>"UNI-FR - Java Patching - Prod"</td>
+<td>"Deiva"</td>
+<td>2025-12-16</td>
+<td>"SCHEDULED"</td>
+<td>"Java Patching in ADP completed"</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"CHANGE"</td>
+<td>"TKT1234"</td>
+<td>"HYDRO - HANA DB Parameter Change"</td>
+<td>"Deiva"</td>
+<td>2025-12-09</td>
+<td>"IN-PROGRESS"</td>
+<td>"HANA DB Parameter updated in Dev System"</td>
+</tr>
+</table></body></html>

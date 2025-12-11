@@ -1,0 +1,6 @@
+erp_group,incident_change,incident_change_number,incident_text,assignee,dead_line,status,actions_taken
+6.CVSS,"REPORTS","S4PRJ","TEST To check DATE format","NATESAN",2025-12-05,"RESOLVED","CR/AC is awaiting approvals"
+6.CVSS,"INCIDENT","TEST","TEST - Implementation","Vishnu",2025-12-03,"RESOLVED","SNOTE Implementation"
+6.CVSS,"REPORTS","Test","Airbus - Weekly Report","Deiva",2025-12-02,"RESOLVED","Weekly Report generated and Shared with Client"
+6.CVSS,"CHANGE","TKT12345","Breitling - Kernel Patching - Non Prod System","Vishnu & Deiva",2025-12-02,"IN-PROGRESS","S4D - Kernel Patched "
+6.CVSS,"INCIDENT","TR1300","UNI-FR - Java Patching - Prod","Deiva",2025-12-16,"SCHEDULED","Java Patching in ADP completed"

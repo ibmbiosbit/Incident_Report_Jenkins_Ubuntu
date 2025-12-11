@@ -1,0 +1,312 @@
+<html><head><title>TWIN BC TEAM Report</title></head><body><h2>TWIN UNIFIED ICE Report</h2><table border='1'>
+<tr>
+<th>ERP_GROUP</th>
+<th>CATEGORY</th>
+<th>REFERENCE_NUMBER</th>
+<th>TEXT</th>
+<th>ASSIGNEE</th>
+<th>DEADLINE</th>
+<th>STATUS</th>
+<th>ACTION_TAKEN</th>
+</tr>
+<tr>
+<td>5.ERP6</td>
+<td>"CHANGE"</td>
+<td>"CHANGE"</td>
+<td>"A10/A11 upgrade"</td>
+<td>"Dinesh"</td>
+<td>2025-12-12</td>
+<td>"IN-PROGRESS"</td>
+<td>"BASIS support"</td>
+</tr>
+<tr>
+<td>5.ERP6</td>
+<td>"EOD"</td>
+<td>"CHANGE"</td>
+<td>"AIX migration"</td>
+<td>"Dinesh"</td>
+<td>2025-12-12</td>
+<td>"IN-PROGRESS"</td>
+<td>"BASIS support"</td>
+</tr>
+<tr>
+<td>5.ERP6</td>
+<td>"INCIDENT"</td>
+<td>"139383"</td>
+<td>"HANA DB growth - BALDAT"</td>
+<td>"Dinesh"</td>
+<td>2025-12-03</td>
+<td>"RESOLVED"</td>
+<td>"Analysed and solved "</td>
+</tr>
+<tr>
+<td>5.ERP6</td>
+<td>"INCIDENT"</td>
+<td>"139582"</td>
+<td>"P80 dumps and performance"</td>
+<td>"Dinesh"</td>
+<td>2025-12-12</td>
+<td>"IN-PROGRESS"</td>
+<td>"Analysis"</td>
+</tr>
+<tr>
+<td>5.ERP6</td>
+<td>"INCIDENT"</td>
+<td>"INCIDENT"</td>
+<td>"CDN backup sync"</td>
+<td>"Dinesh"</td>
+<td>2025-12-03</td>
+<td>"RESOLVED"</td>
+<td>"Analysis and solved"</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"REPORTS"</td>
+<td>"Weekly Report"</td>
+<td>"Airbus - Weekly FUP Report"</td>
+<td>"Deiva"</td>
+<td>2025-12-02</td>
+<td>"RESOLVED"</td>
+<td>"Weekly FUP Report Generated & Analyzed and Sent to Customer "</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"INCIDENT"</td>
+<td>"1000244306"</td>
+<td>"MSC  - TR Movement to Production"</td>
+<td>"Deiva/Vishnu"</td>
+<td>2025-12-09</td>
+<td>"IN-PROGRESS"</td>
+<td>"TR Movement to Production is planned for this week's weekly wave"</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"INCIDENT"</td>
+<td>"136837"</td>
+<td>"UNI-FR: Kernel Patching"</td>
+<td>"Deiva/Vishnu"</td>
+<td>2025-11-28</td>
+<td>"RESOLVED"</td>
+<td>"Kernel Patching in Soman and ADS Production system is completed"</td>
+</tr>
+<tr>
+<td>1.RICHEMONT</td>
+<td>"EOD"</td>
+<td>"RISE Migrations"</td>
+<td>"DB1/DBJ Migrations"</td>
+<td>"Bala"</td>
+<td>2025-12-05</td>
+<td>"WAITING_VENDOR"</td>
+<td>"Awaiting for Handover to perform Post Actions"</td>
+</tr>
+<tr>
+<td>4.ERP4</td>
+<td>"CHANGE"</td>
+<td>"CHANGE"</td>
+<td>"AVRIL: System Refresh"</td>
+<td>"Rakesh Kalai"</td>
+<td>2025-12-04</td>
+<td>"WAITING_CUSTOMER"</td>
+<td>"OEQ OBQ OAQ Refresh completed awaiting customer feedback"</td>
+</tr>
+<tr>
+<td>4.ERP4</td>
+<td>"CHANGE"</td>
+<td>"CHANGE"</td>
+<td>"AVRIL: BOBI SAML2 Reconfiguration"</td>
+<td>"Rakesh"</td>
+<td>2025-12-08</td>
+<td>"SCHEDULED"</td>
+<td>"Staging planned for coming Monday along with failover test"</td>
+</tr>
+<tr>
+<td>4.ERP4</td>
+<td>"INCIDENT"</td>
+<td>"INCIDENT"</td>
+<td>"BDR: Turkey Character print issue"</td>
+<td>"Rakesh"</td>
+<td>2025-12-26</td>
+<td>"IN-PROGRESS"</td>
+<td>"Smartform code to be adapted in parallel following up with SAP "</td>
+</tr>
+<tr>
+<td>4.ERP4</td>
+<td>"CHANGE"</td>
+<td>"CHANGE"</td>
+<td>"AVRIL: DRP "</td>
+<td>"Kalai"</td>
+<td>2025-12-07</td>
+<td>"SCHEDULED"</td>
+<td>"DRP planned for BOBI IDM systems this weekend"</td>
+</tr>
+<tr>
+<td>4.ERP4</td>
+<td>"AUTOMATION"</td>
+<td>"CHANGE"</td>
+<td>"Import table front end change "</td>
+<td>"Rakesh"</td>
+<td>2025-12-26</td>
+<td>"IN-PROGRESS"</td>
+<td>"Changes in progress"</td>
+</tr>
+<tr>
+<td>4.ERP4</td>
+<td>"AUTOMATION"</td>
+<td>"CHANGE"</td>
+<td>"HANA Revision : DB2 Automation "</td>
+<td>"Kalai"</td>
+<td>2025-12-26</td>
+<td>"IN-PROGRESS"</td>
+<td>"Changes in progress"</td>
+</tr>
+<tr>
+<td>3.ERP3</td>
+<td>"CHANGE"</td>
+<td>"Change"</td>
+<td>"Aldes : Security patch update completed on Solution Manager"</td>
+<td>"SRINIVASAN"</td>
+<td>2025-12-03</td>
+<td>"RESOLVED"</td>
+<td>"Security patch update on JOL Solution Manager Java system"</td>
+</tr>
+<tr>
+<td>3.ERP3</td>
+<td>"CHANGE"</td>
+<td>"Change"</td>
+<td>"Barbier : BW system Solution Manager integration"</td>
+<td>"SRINIVASAN"</td>
+<td>2025-12-10</td>
+<td>"IN-PROGRESS"</td>
+<td>"DAA installation completed on DEV Prod 2 instances has port issue"</td>
+</tr>
+<tr>
+<td>3.ERP3</td>
+<td>"CHANGE"</td>
+<td>"Change"</td>
+<td>"Aldes: S4/HANA 2023 upgrade completed on Sandbox system"</td>
+<td>"SRINIVASAN"</td>
+<td>2025-12-01</td>
+<td>"RESOLVED"</td>
+<td>"System released to functional team for post steps and validation"</td>
+</tr>
+<tr>
+<td>1.RICHEMONT</td>
+<td>"EOD"</td>
+<td>"RISE Migrations"</td>
+<td>"QM1/QM2 Solman Systems"</td>
+<td>"Vijay/Bala"</td>
+<td>2025-12-10</td>
+<td>"IN-PROGRESS"</td>
+<td>"Preparation Works in Progress"</td>
+</tr>
+<tr>
+<td>2.ERP2</td>
+<td>"INCIDENT"</td>
+<td>"INC00771617"</td>
+<td>"/hana/data reached threshold value on OBH server"</td>
+<td>"Mani/Sasi"</td>
+<td>2025-11-28</td>
+<td>"RESOLVED"</td>
+<td>"Analysed DB growth was normal /hana/data extended  cluster nodes of OBH"</td>
+</tr>
+<tr>
+<td>2.ERP2</td>
+<td>"INCIDENT"</td>
+<td>"INC00773356"</td>
+<td>"Dump when creating a transport order on T1B eclipse"</td>
+<td>"Mani"</td>
+<td>2025-12-01</td>
+<td>"WAITING_VENDOR"</td>
+<td>"SAPSUPPORT is  missing AUTH for creating transport order."</td>
+</tr>
+<tr>
+<td>2.ERP2</td>
+<td>"INCIDENT"</td>
+<td>"INC00773549"</td>
+<td>"MII messages not being process in SAP O75"</td>
+<td>"Mani"</td>
+<td>2025-12-01</td>
+<td>"IN-PROGRESS"</td>
+<td>"Over 25K lock entries on SM12 occupied by EHS users advised Ztcode ZLT10."</td>
+</tr>
+<tr>
+<td>2.ERP2</td>
+<td>"CHANGE"</td>
+<td>"CHG0042065"</td>
+<td>"No logs after activating parameter icm/HTTP/logging_0"</td>
+<td>"Mani"</td>
+<td>2025-12-02</td>
+<td>"IN-PROGRESS"</td>
+<td>"Parameter values format are wrong created new change to update it."</td>
+</tr>
+<tr>
+<td>2.ERP2</td>
+<td>"INCIDENT"</td>
+<td>"I-463490"</td>
+<td>"Panzani P1 incident - /usr/sap reached 96% on BOBI Prod"</td>
+<td>"Mani"</td>
+<td>2025-12-02</td>
+<td>"RESOLVED"</td>
+<td>"Many hprof files generated on logging directory housekeeping done."</td>
+</tr>
+<tr>
+<td>1.RICHEMONT</td>
+<td>"INCIDENT"</td>
+<td>"INC6126433"</td>
+<td>"EWA Action Items"</td>
+<td>"Bala"</td>
+<td>2025-12-10</td>
+<td>"WAITING_CUSTOMER"</td>
+<td>"Implemented until Preprod"</td>
+</tr>
+<tr>
+<td>1.RICHEMONT</td>
+<td>"INCIDENT"</td>
+<td>"INC6146496"</td>
+<td>"HMC for PC1 CRM PROD"</td>
+<td>"Bala"</td>
+<td>2025-12-10</td>
+<td>"WAITING_CUSTOMER"</td>
+<td>"Waiting for CR approvals"</td>
+</tr>
+<tr>
+<td>1.RICHEMONT</td>
+<td>"EOD"</td>
+<td>"RISE Migrations"</td>
+<td>"RISE China Systems Integration"</td>
+<td>"Laks/Bala"</td>
+<td>2025-12-11</td>
+<td>"IN-PROGRESS"</td>
+<td>"Troubleshooting with F/W & N/W Teams"</td>
+</tr>
+<tr>
+<td>1.RICHEMONT</td>
+<td>"EOD"</td>
+<td>"S/4 Conversion"</td>
+<td>"ERP S/4 Conversion POC"</td>
+<td>"Vijay"</td>
+<td>2026-03-31</td>
+<td>"IN-PROGRESS"</td>
+<td>"SUM Preprocessing ongoing"</td>
+</tr>
+<tr>
+<td>1.RICHEMONT</td>
+<td>"EOD"</td>
+<td>"RISE Migration"</td>
+<td>"Solman Q Migration to RISE"</td>
+<td>"Vijay"</td>
+<td>2025-12-10</td>
+<td>"IN-PROGRESS"</td>
+<td>"Migration Preparations Inprogress"</td>
+</tr>
+<tr>
+<td>1.RICHEMONT</td>
+<td>"EOD"</td>
+<td>"RISE Migration"</td>
+<td>"Solman Q Migration to RISE"</td>
+<td>"Vijay"</td>
+<td>2025-12-10</td>
+<td>"IN-PROGRESS"</td>
+<td>"Migration Preparations Inprogress"</td>
+</tr>
+</table></body></html>

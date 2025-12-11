@@ -1,0 +1,7 @@
+ERP_GROUP,CATEGORY,REFERENCE_NUMBER,TEXT,ASSIGNEE,DEADLINE,STATUS,ACTION_TAKEN
+6.CVSS,"REPORTS","S4PRJ","TEST To check DATE format","NATESAN",2025-12-05,"RESOLVED","CR/AC is awaiting approvals"
+6.CVSS,"INCIDENT","TEST","TEST - Implementation","Vishnu",2025-12-03,"RESOLVED","SNOTE Implementation"
+6.CVSS,"REPORTS","Test","Airbus - Weekly Report","Deiva",2025-12-02,"RESOLVED","Weekly Report generated and Shared with Client"
+6.CVSS,"CHANGE","TKT12345","Breitling - Kernel Patching - Non Prod System","Vishnu & Deiva",2025-12-02,"IN-PROGRESS","S4D - Kernel Patched "
+6.CVSS,"INCIDENT","TR1300","UNI-FR - Java Patching - Prod","Deiva",2025-12-16,"SCHEDULED","Java Patching in ADP completed"
+6.CVSS,"CHANGE","TKT1234","HYDRO - HANA DB Parameter Change","Deiva",2025-12-09,"IN-PROGRESS","HANA DB Parameter updated in Dev System"
