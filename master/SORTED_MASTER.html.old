@@ -1,0 +1,21 @@
+<html><head><title>TWIN BC TEAM Report</title><link rel="stylesheet" href="background.css"></head><body><h2>TWIN UNIFIED ICE Report</h2><table border='1'><tr>
+<th>erp_group</th>
+<th>incident_change</th>
+<th>incident_change_number</th>
+<th>incident_text</th>
+<th>assignee</th>
+<th>dead_line</th>
+<th>status</th>
+<th>actions_taken</th>
+</tr>
+<tr>
+<td>1.RICHEMONT</td>
+<td>"INCIDENT"</td>
+<td>"INC0975342"</td>
+<td>"PROBLEM WITH VR1"</td>
+<td>"Bala Sankar"</td>
+<td>2025-12-19</td>
+<td>"IN-PROGRESS"</td>
+<td>"Uncar of the kernel is done"</td>
+</tr>
+</table></body></html>
