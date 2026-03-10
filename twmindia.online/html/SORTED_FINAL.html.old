@@ -1,0 +1,301 @@
+<html><head><title>TWIN BC TEAM Report</title><link rel="stylesheet" href="background.css"></head><body><h2>TWIN UNIFIED ICE Report</h2><table border='1'><tr>
+<th>ERP_GROUP</th>
+<th>CATEGORY</th>
+<th>REFERENCE_NUMBER</th>
+<th>TEXT</th>
+<th>ASSIGNEE</th>
+<th>DEADLINE</th>
+<th>STATUS</th>
+<th>ACTION_TAKEN</th>
+</tr>
+<tr>
+<td>1.RICHEMONT</td>
+<td>"REPORTS"</td>
+<td>"EWA"</td>
+<td>"EWA Recommendations"</td>
+<td>"Bala"</td>
+<td>2026-01-15</td>
+<td>"WAITING_CUSTOMER"</td>
+<td>"Awaiting L3 approval for CR/AC creation"</td>
+</tr>
+<tr>
+<td>1.RICHEMONT</td>
+<td>"CHANGE"</td>
+<td>"Solution Tools Upgrade"</td>
+<td>"STPI/STAPI Campaign"</td>
+<td>"All"</td>
+<td>2026-01-15</td>
+<td>"SCHEDULED"</td>
+<td>"CR/AC is awaiting approvals"</td>
+</tr>
+<tr>
+<td>1.RICHEMONT</td>
+<td>"EOD"</td>
+<td>"S/4 Conversion"</td>
+<td>"ERP S/4 Conversion POC"</td>
+<td>"Vijay"</td>
+<td>2026-03-31</td>
+<td>"IN-PROGRESS"</td>
+<td>"SUM Preprocessing ongoing"</td>
+</tr>
+<tr>
+<td>1.RICHEMONT</td>
+<td>"INCIDENT"</td>
+<td>"For Test"</td>
+<td>"For Test"</td>
+<td>"Bala"</td>
+<td>2026-01-29</td>
+<td>"RESOLVED"</td>
+<td>"For Test"</td>
+</tr>
+<tr>
+<td>2.ERP2</td>
+<td>"CHANGE"</td>
+<td>"CHG0042516"</td>
+<td>"GTS RISE Cloud ALM setup"</td>
+<td>"Hari"</td>
+<td>2026-01-31</td>
+<td>"RESOLVED"</td>
+<td>"GTS RISE SAP systems - G11 & O11 configured in Cloud ALM"</td>
+</tr>
+<tr>
+<td>2.ERP2</td>
+<td>"INCIDENT"</td>
+<td>"INC00791154"</td>
+<td>"O3J SLD system was down"</td>
+<td>"Hari"</td>
+<td>2026-01-05</td>
+<td>"RESOLVED"</td>
+<td>"Issue due to SCS cluster server abrupt shutdown due to AWS HW issue"</td>
+</tr>
+<tr>
+<td>2.ERP2</td>
+<td>"CHANGE"</td>
+<td>"CHG0042442"</td>
+<td>"PA_SE_IN component update"</td>
+<td>"Hari"</td>
+<td>2026-01-08</td>
+<td>"IN-PROGRESS"</td>
+<td>"component update in SAP HR T88 system"</td>
+</tr>
+<tr>
+<td>2.ERP2</td>
+<td>"INCIDENT"</td>
+<td>"143604"</td>
+<td>"Fournier: SOST mail issue in QS4 system"</td>
+<td>"Hari"</td>
+<td>2026-01-07</td>
+<td>"RESOLVED"</td>
+<td>"default domain not maintained in SCOT mails started transmitting after update"</td>
+</tr>
+<tr>
+<td>2.ERP2</td>
+<td>"CHANGE"</td>
+<td>"CHG0042158"</td>
+<td>"Arkema: R62 staging system handover to IBM"</td>
+<td>"Hari"</td>
+<td>2026-01-07</td>
+<td>"RESOLVED"</td>
+<td>"trans directory was setup as EFS volume yesterday and STMS was reconfigured. System will be handed over to IBM for S/4 conversion in Jan 3rd week"</td>
+</tr>
+<tr>
+<td>2.ERP2</td>
+<td>"INCIDENT"</td>
+<td>"CHG0042509"</td>
+<td>"Logging parameter update for icm/HTT/logging_0"</td>
+<td>"Manikandan ANBAZHAGAN"</td>
+<td>2025-12-19</td>
+<td>"RESOLVED"</td>
+<td>"PARAMAMETER UPDATED"</td>
+</tr>
+<tr>
+<td>2.ERP2</td>
+<td>"CHANGE"</td>
+<td>"CHG0042429"</td>
+<td>"New entry in SAP GUI for R62 Stagging"</td>
+<td>"Mani"</td>
+<td>2026-01-08</td>
+<td>"IN-PROGRESS"</td>
+<td>"in progress"</td>
+</tr>
+<tr>
+<td>2.ERP2</td>
+<td>"CHANGE"</td>
+<td>"CHG0042410"</td>
+<td>"T11 BAU DECOMMISSION"</td>
+<td>"MANI"</td>
+<td>2025-12-19</td>
+<td>"RESOLVED"</td>
+<td>"DONE"</td>
+</tr>
+<tr>
+<td>3.ERP3</td>
+<td>"INCIDENT"</td>
+<td>"Incident"</td>
+<td>"GCA BW Dev performance issue"</td>
+<td>"Srinivasan"</td>
+<td>2026-01-15</td>
+<td>"IN-PROGRESS"</td>
+<td>"trace taken and analysis is in progress"</td>
+</tr>
+<tr>
+<td>4.ERP4</td>
+<td>"CHANGE"</td>
+<td>"CHANGE"</td>
+<td>"AVRIL: BOBI SSO standardization"</td>
+<td>"Rakesh Kalai"</td>
+<td>2026-01-05</td>
+<td>"RESOLVED"</td>
+<td>"SSO standardization completed for the entire landscape"</td>
+</tr>
+<tr>
+<td>4.ERP4</td>
+<td>"CHANGE"</td>
+<td>"CHANGE"</td>
+<td>"AVRIL: Security breach"</td>
+<td>"Rakesh Kalai"</td>
+<td>2026-01-30</td>
+<td>"IN-PROGRESS"</td>
+<td>"Systems identified and implementation plan shared."</td>
+</tr>
+<tr>
+<td>4.ERP4</td>
+<td>"CHANGE"</td>
+<td>"CHANGE"</td>
+<td>"AVRIL: Sybase CVSS"</td>
+<td>"Rakesh Kalai"</td>
+<td>2026-01-30</td>
+<td>"IN-PROGRESS"</td>
+<td>"Working on the planning"</td>
+</tr>
+<tr>
+<td>4.ERP4</td>
+<td>"CHANGE"</td>
+<td>"CHANGE"</td>
+<td>"AVRIL: OEX Refresh"</td>
+<td>"Rakesh Kalai"</td>
+<td>2026-01-30</td>
+<td>"IN-PROGRESS"</td>
+<td>"Awaiting customer validation"</td>
+</tr>
+<tr>
+<td>4.ERP4</td>
+<td>"AUTOMATION"</td>
+<td>"CHANGE"</td>
+<td>"Import frontend "</td>
+<td>"Rakesh"</td>
+<td>2026-01-30</td>
+<td>"IN-PROGRESS"</td>
+<td>"Import frontend changes in progress"</td>
+</tr>
+<tr>
+<td>4.ERP4</td>
+<td>"AUTOMATION"</td>
+<td>"CHANGE"</td>
+<td>"Strust Certificate global view"</td>
+<td>"Kalai"</td>
+<td>2026-01-30</td>
+<td>"IN-PROGRESS"</td>
+<td>"Completed for Avril"</td>
+</tr>
+<tr>
+<td>5.ERP6</td>
+<td>"CHANGE"</td>
+<td>"GEODIS CHANGE"</td>
+<td>"P10 SUM uptime preparation"</td>
+<td>"Dinesh"</td>
+<td>2026-01-17</td>
+<td>"IN-PROGRESS"</td>
+<td>"SUM execution"</td>
+</tr>
+<tr>
+<td>5.ERP6</td>
+<td>"CHANGE"</td>
+<td>"GEODIS CHANGE"</td>
+<td>"SAP router SNC certification"</td>
+<td>"Dinesh"</td>
+<td>2026-01-06</td>
+<td>"RESOLVED"</td>
+<td>"Renewed SAP certificate"</td>
+</tr>
+<tr>
+<td>5.ERP6</td>
+<td>"CHANGE"</td>
+<td>"GEODIS CHANGE"</td>
+<td>"T10 F3 HR patching"</td>
+<td>"Dinesh"</td>
+<td>2025-12-22</td>
+<td>"RESOLVED"</td>
+<td>"SPAM update"</td>
+</tr>
+<tr>
+<td>5.ERP6</td>
+<td>"INCIDENT"</td>
+<td>"GEODIS INCIDENT"</td>
+<td>"P10 invoice download slowness"</td>
+<td>"Dinesh"</td>
+<td>2026-01-05</td>
+<td>"RESOLVED"</td>
+<td>"coordinated with client and solved"</td>
+</tr>
+<tr>
+<td>5.ERP6</td>
+<td>"INCIDENT"</td>
+<td>"GEODIS INCIDENT"</td>
+<td>"D80 HANA memory issue"</td>
+<td>"Dinesh"</td>
+<td>2026-01-05</td>
+<td>"RESOLVED"</td>
+<td>"Analyzed and took action on table cleanup"</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"INCIDENT"</td>
+<td>"143321"</td>
+<td>"Breitling - Hot News Note Implementation"</td>
+<td>"Vishnu"</td>
+<td>2026-01-29</td>
+<td>"IN-PROGRESS"</td>
+<td>"Dev & Qua Implemented Awaiting Approval for Prod"</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"INCIDENT"</td>
+<td>"143320"</td>
+<td>"UNI-FR - Hot News Implementation"</td>
+<td>"Vishnu"</td>
+<td>2026-01-29</td>
+<td>"IN-PROGRESS"</td>
+<td>"Awaiting Approval for Implementation"</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"REPORTS"</td>
+<td>"Weekly Report"</td>
+<td>"Airbus - Weekly FUP Report"</td>
+<td>"Deiva"</td>
+<td>2026-01-06</td>
+<td>"RESOLVED"</td>
+<td>"Weekly FUP Report Generated & Analyzed and Sent to Customer "</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"INCIDENT"</td>
+<td>"8000016557"</td>
+<td>"Airbus - Lot 23 ECC System Implementation"</td>
+<td>"Deiva"</td>
+<td>2026-02-02</td>
+<td>"IN-PROGRESS"</td>
+<td>"Lot 23  SNote Implementation is in Progress"</td>
+</tr>
+<tr>
+<td>6.CVSS</td>
+<td>"INCIDENT"</td>
+<td>"TKT223014"</td>
+<td>"Patek Philippe - December CVSS Implementation"</td>
+<td>"Deiva & Vishnu"</td>
+<td>2026-01-13</td>
+<td>"IN-PROGRESS"</td>
+<td>"Prod Systems implementation planned on 11 JAN"</td>
+</tr>
+</table></body></html>
